@@ -24,10 +24,11 @@ h1{font-size:clamp(30px,5.4vw,46px);line-height:1.05;margin:0 0 10px;text-align:
 .lead{text-align:center;color:var(--mu);font-size:17px;margin:0 0 22px}
 .lead b{color:var(--ink)}
 .card{background:var(--card);color:var(--ct);border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,.45);overflow:hidden}
-.top{background:linear-gradient(135deg,var(--red),#8f0b21);color:#fff;padding:24px 26px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:flex-end;justify-content:space-between}
+.top{position:relative;background:linear-gradient(135deg,var(--red),#8f0b21);color:#fff;padding:40px 26px 24px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:flex-end;justify-content:space-between}
 .top .lb{font-size:14px;opacity:.85}
 .big{font-size:clamp(40px,8vw,60px);font-weight:800;line-height:1;white-space:nowrap}
 .big small{font-size:.38em;font-weight:600;opacity:.9}
+.stamp{position:absolute;top:14px;right:20px;color:#14171c;font-weight:800;font-size:clamp(20px,4.6vw,28px);letter-spacing:.14em;line-height:1;padding:6px 8px 6px 14px;border:3px solid #14171c;border-radius:8px;transform:rotate(-3deg);text-transform:uppercase}
 .price{text-align:right}.price .v{font-size:24px;font-weight:700;white-space:nowrap}
 .grid{display:grid;grid-template-columns:minmax(0,1fr);padding:6px 26px}
 .it{padding:14px 0;border-bottom:1px solid #eceef1;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
@@ -86,6 +87,7 @@ footer{text-align:center;color:var(--mu);font-size:13px;padding:26px 16px 36px}
 
 <div class="card">
  <div class="top">
+  <div class="stamp" aria-label="Pavyzdys">Pavyzdys</div>
   <div><div class="lb">Mėnesio įmoka</div><div class="big">326,50 € <small>/ mėn.</small></div></div>
   <div class="price"><div class="lb">Automobilio kaina</div><div class="v">17 900 €</div></div>
  </div>
